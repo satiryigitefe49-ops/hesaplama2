@@ -1,0 +1,41 @@
+/* Tüm sayfanın arka planını ve hizalamasını yapıyoruz */
+body {
+    background-color: #333333; /* Koyu gri arka plan */
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center; /* Yatayda ortala */
+    align-items: center;     /* Dikeyde ortala */
+    height: 100vh;           /* Ekranın tam ortasına al */
+    margin: 0;
+}
+
+/* Hesap makinesinin dış çerçevesi */
+.kutu {
+    background-color: #0e3bcf; /* Daha koyu gri kutu */
+    padding: 20px;
+    border-radius: 10px; /* Köşeleri biraz yuvarla */
+    width: 280px;
+}
+
+/* Üstteki beyaz ekran */
+#ekran {
+    width: 100%;
+    height: 50px;
+    font-size: 24px;
+    text-align: right; /* Sayılar sağa yaslı olsun */
+    padding: 5px;
+    box-sizing: border-box; /* Kutunun taşmasını engeller */
+    margin-bottom: 15px; /* Butonlarla arasına boşluk bırak */
+}
+
+/* Butonları 4 sütunlu bir ızgara şeklinde diziyoruz */
+.butonlar {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* Yan yana 4 eşit buton */
+    gap: 8px; /* Butonların arasındaki boşluk */
+}
+
+/* Standart sayı butonlarının stili */
+button {
+    height: 50px;
+    font
